@@ -31,10 +31,18 @@ interface ExperienceItem {
 
 export const experienceData: ExperienceItem[] = [
   {
+    id: "5",
+    title: "Senior Software Engineer",
+    company: "EPAM Systems",
+    period: "JUN 2026 - PRESENT",
+    entries: [],
+    type: 'full-time'
+  },
+  {
     id: "4",
     title: "Backend / DevOps Engineer",
     company: "Apptimia",
-    period: "JUL 2025 - PRESENT",
+    period: "JUL 2025 - MAY 2026",
     entries: [
       {
         id: "4-1",
